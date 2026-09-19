@@ -4,9 +4,9 @@ I build machine learning systems and software applications across **computer vis
 
 Currently working as an **Software Engineer Trainee at BJIT**, with hands-on experience taking projects from data collection and model development through APIs, applications, containerization, and deployment.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ahsanrizvi99-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahsanrizvi99)
+[![GitHub](https://img.shields.io/badge/GitHub-ahsanrizviii-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahsanrizviii)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahsanrizviii-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahsanrizviii/)
-[![Profile Views](https://komarev.com/ghpvc/?username=ahsanrizvi99&style=flat-square&label=Profile%20Views)](https://github.com/ahsanrizvi99)
+[![Profile Views](https://komarev.com/ghpvc/?username=ahsanrizviii&style=flat-square&label=Profile%20Views)](https://github.com/ahsanrizviii)
 
 ---
 
@@ -29,7 +29,7 @@ An end-to-end marketplace intelligence platform that collects Amazon product and
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-[View Repository →](https://github.com/ahsanrizvi99/amazon-product-intelligence)
+[View Repository →](https://github.com/ahsanrizviii/amazon-product-intelligence)
 
 ---
 
@@ -45,7 +45,7 @@ A full-stack virtual try-on platform implementing **VITON-HD** through a hybrid-
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-[View Repository →](https://github.com/ahsanrizvi99/ai-virtual-fitting-room)
+[View Repository →](https://github.com/ahsanrizviii/ai-virtual-fitting-room)
 
 ---
 
@@ -62,7 +62,7 @@ A machine learning-based cybersecurity system for detecting **SQL injection and 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-[View Repository →](https://github.com/ahsanrizvi99/realtime-web-attack-detection-ml)
+[View Repository →](https://github.com/ahsanrizviii/realtime-web-attack-detection-ml)
 
 ---
 
@@ -80,7 +80,7 @@ A deep learning system for automated ECG heartbeat classification using a custom
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-[View Repository →](https://github.com/ahsanrizvi99/ecg-heartbeat-classifier-cnn)
+[View Repository →](https://github.com/ahsanrizviii/ecg-heartbeat-classifier-cnn)
 
 ---
 
@@ -97,7 +97,7 @@ A machine learning benchmarking project comparing six algorithms for healthcare 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&logo=xgboost&logoColor=white)
 
-[View Repository →](https://github.com/ahsanrizvi99/healthcare-ml-classification-models)
+[View Repository →](https://github.com/ahsanrizviii/healthcare-ml-classification-models)
 
 ---
 
@@ -112,7 +112,7 @@ An automated data engineering pipeline and Django web application that scrapes, 
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-[View Repository →](https://github.com/ahsanrizvi99/budget-bazaar-webapp)
+[View Repository →](https://github.com/ahsanrizviii/budget-bazaar-webapp)
 
 ---
 
@@ -194,7 +194,7 @@ North South University · 2021 — 2025
 ---
 
 <p align="center">
-  <a href="https://github.com/ahsanrizvi99?tab=repositories">
+  <a href="https://github.com/ahsanrizviii?tab=repositories">
     <b>View all repositories →</b>
   </a>
 </p>
