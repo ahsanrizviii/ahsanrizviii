@@ -2,7 +2,7 @@
 
 I build machine learning systems and software applications across **computer vision, deep learning, security analytics, NLP, and applied AI**.
 
-Currently working as an **Software Engineer Trainee at BJIT**, with hands-on experience taking projects from data collection and model development through APIs, applications, containerization, and deployment.
+Currently working as an **Software Engineer at BJIT**, with hands-on experience taking projects from data collection and model development through APIs, applications, containerization, and deployment.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ahsanrizviii-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ahsanrizviii)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahsanrizviii-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahsanrizviii/)
